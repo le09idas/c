@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Home"
             }
           }
         ]
@@ -199,6 +199,16 @@
   "active": "0f4683dc485b38cb",
   "lastOpenFiles": [
     "lessons/week1_lesson1.md",
+    "exercises/week1/lesson1/exercise2.c",
+    "Untitled.base",
+    "examples/week1/lesson1/a.out",
+    "examples/week1/lesson1/hello.c",
+    "examples/week1/lesson1",
+    "examples/week1",
+    "examples",
+    "exercises/week1/lesson1/hello.c",
+    "exercises/week1/lesson1",
+    "exercises/week1/lesson_1_example/hello.c",
     "Home.md",
     "README.md",
     "flashcards/week1_getting_started.md"
